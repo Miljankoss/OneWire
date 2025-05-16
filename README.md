@@ -1,4 +1,4 @@
-# Basic Concepts of Web Technology 2018
+# PhotoSwipe
 
 ### Front-end material
 
