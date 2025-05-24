@@ -1,4 +1,4 @@
-# PhotoSwipe
+# OneWire
 
 ### Front-end material
 
